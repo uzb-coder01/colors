@@ -7,10 +7,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="main">
-  <h1>Ranglar generatori</h1>
-  <p id="rang-kodi">#ffffff</p>
-  <button id="btn-change">Rangni o'zgartir</button>
+  <div class="kof-app">
+  <h1 class="title">MLBB x KOF Skins</h1>
+  
+  <div class="filter-container" id="filter-container">
+    <button class="filter-btn active" data-role="all">All Skins</button>
+    <button class="filter-btn" data-role="assasin">Assassins</button>
+    <button class="filter-btn" data-role="fighter">Fighters</button>
+    <button class="filter-btn" data-role="mag">Mages</button>
+  </div>
+
+  <div class="hero-grid" id="hero-wrapper"></div>
 </div>
     <script src="main.js"></script>
 </body>
