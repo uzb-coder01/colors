@@ -1,7 +1,7 @@
 body {
   background: #05080a;
   color: white;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   padding: 20px;
   margin: 0;
 }
@@ -32,7 +32,8 @@ body {
   text-transform: uppercase;
   border-radius: 4px;
 }
-.filter-btn.active, .filter-btn:hover {
+.filter-btn.active,
+.filter-btn:hover {
   border-color: #ff3e3e;
   background: #ff3e3e;
   box-shadow: 0 0 20px rgba(255, 62, 62, 0.6);
@@ -62,7 +63,7 @@ body {
   height: 350px;
   object-fit: cover;
   display: block;
-  filter: blur(8px) grayscale(100%); 
+  filter: blur(8px) grayscale(100%);
   transform: scale(1);
   transition: 0.6s ease-in-out;
 }
@@ -72,7 +73,7 @@ body {
 }
 .hero-info {
   padding: 20px;
-  background: linear-gradient(to top, rgba(0,0,0,1) 30%, transparent);
+  background: linear-gradient(to top, rgba(0, 0, 0, 1) 30%, transparent);
   position: absolute;
   bottom: 0;
   width: 100%;
